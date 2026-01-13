@@ -1,0 +1,236 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChatGPT//Sezer MEALS SPRING//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Istanbul
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:TRT
+DTSTART:20160101T000000
+END:STANDARD
+END:VTIMEZONE
+
+BEGIN:VEVENT
+UID:meals-spring-breakfast-mo@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazartesi Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260406T093000
+DTEND;TZID=Europe/Istanbul:20260406T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO;BYMONTH=4,5,6
+DESCRIPTION:Sebze: roka + maydanoz + dereotu + taze sogan.\nMeyve: cilek.\nSecenek: 3 tam + 2 beyaz / veya menemen / veya yogurt + yumurta.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-breakfast-tu@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Salı Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260407T093000
+DTEND;TZID=Europe/Istanbul:20260407T100000
+RRULE:FREQ=WEEKLY;BYDAY=TU;BYMONTH=4,5,6
+DESCRIPTION:Sebze: domates + salatalik + dereotu.\nMeyve: cagla/yesil erik.\nSecenek: 3 tam haslama / veya omlet + mantar / veya yogurt + yumurta.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-breakfast-we@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Çarşamba Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260401T093000
+DTEND;TZID=Europe/Istanbul:20260401T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE;BYMONTH=4,5,6
+DESCRIPTION:Mac gunu hafif: domates + salatalik + dereotu.\nMeyve: elma veya cilek (1 porsiyon).\nSecenek: 3 tam + 1 beyaz / veya 2 tam + 2 beyaz + yogurt.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-breakfast-th@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Perşembe Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260402T093000
+DTEND;TZID=Europe/Istanbul:20260402T100000
+RRULE:FREQ=WEEKLY;BYDAY=TH;BYMONTH=4,5,6
+DESCRIPTION:Sebze: roka + maydanoz.\nMeyve: yenidunya (varsa) veya cilek.\nSecenek: 3 tam omlet + ispanak / veya 3 tam haslama.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-breakfast-fr@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cuma Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260403T093000
+DTEND;TZID=Europe/Istanbul:20260403T100000
+RRULE:FREQ=WEEKLY;BYDAY=FR;BYMONTH=4,5,6
+DESCRIPTION:Sebze: roka + dereotu.\nMeyve: kiraz (mevsimdeyse) yoksa cilek.\nSecenek: 4 tam + 1 beyaz / veya 3 tam + 2 beyaz.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-breakfast-sa@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cumartesi Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260404T093000
+DTEND;TZID=Europe/Istanbul:20260404T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA;BYMONTH=4,5,6
+DESCRIPTION:Sebze: domates + salatalik + maydanoz.\nMeyve: erik.\nSecenek: 3 tam / veya 2 tam + 3 beyaz + yogurt.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-breakfast-su@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazar Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260405T093000
+DTEND;TZID=Europe/Istanbul:20260405T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU;BYMONTH=4,5,6
+DESCRIPTION:Sebze: roka + maydanoz + dereotu.\nMeyve: cilek.\nSecenek: menemen / veya omlet + sebze.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-lunch-mo@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazartesi Öğle
+DTSTART;TZID=Europe/Istanbul:20260406T133000
+DTEND;TZID=Europe/Istanbul:20260406T140000
+RRULE:FREQ=WEEKLY;BYDAY=MO;BYMONTH=4,5,6
+DESCRIPTION:Sebze: enginar veya kuskonmaz.\nMeyve: cilek.\nSecenek: hindi/et/balik + sebze.\nIhtiyac varsa: 1 bardak pilav veya 1-1.5 bardak makarna (pismis).
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-lunch-tu@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Salı Öğle
+DTSTART;TZID=Europe/Istanbul:20260407T140000
+DTEND;TZID=Europe/Istanbul:20260407T143000
+RRULE:FREQ=WEEKLY;BYDAY=TU;BYMONTH=4,5,6
+DESCRIPTION:Sebze: marul/roka salata + taze sogan.\nMeyve: erik.\nSecenek: mercimek/nohut + yogurt veya ton balik + salata.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-lunch-we@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Çarşamba Öğle
+DTSTART;TZID=Europe/Istanbul:20260401T133000
+DTEND;TZID=Europe/Istanbul:20260401T140000
+RRULE:FREQ=WEEKLY;BYDAY=WE;BYMONTH=4,5,6
+DESCRIPTION:Sebze: domates + salatalik (lif kontrollu).\nMeyve: cilek (1 porsiyon).\nSecenek: hindi/et + sebze.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-lunch-th@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Perşembe Öğle
+DTSTART;TZID=Europe/Istanbul:20260402T140000
+DTEND;TZID=Europe/Istanbul:20260402T143000
+RRULE:FREQ=WEEKLY;BYDAY=TH;BYMONTH=4,5,6
+DESCRIPTION:Sebze: bezelye/bakla.\nMeyve: yenidunya veya erik.\nSecenek: bakliyat + yogurt veya balik + salata.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-lunch-fr@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cuma Öğle
+DTSTART;TZID=Europe/Istanbul:20260403T133000
+DTEND;TZID=Europe/Istanbul:20260403T140000
+RRULE:FREQ=WEEKLY;BYDAY=FR;BYMONTH=4,5,6
+DESCRIPTION:Sebze: kabak + yesillik.\nMeyve: kiraz (varsa) yoksa cilek.\nSecenek: et/hindi + sebze.\nIhtiyac varsa: 1 bardak pilav veya 1-1.5 bardak makarna (pismis).
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-lunch-sa@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cumartesi Öğle
+DTSTART;TZID=Europe/Istanbul:20260404T140000
+DTEND;TZID=Europe/Istanbul:20260404T143000
+RRULE:FREQ=WEEKLY;BYDAY=SA;BYMONTH=4,5,6
+DESCRIPTION:Sebze: roka salata + maydanoz.\nMeyve: elma veya erik.\nSecenek: ton balik + salata veya bakliyat + yogurt.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-lunch-su@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazar Öğle
+DTSTART;TZID=Europe/Istanbul:20260405T140000
+DTEND;TZID=Europe/Istanbul:20260405T143000
+RRULE:FREQ=WEEKLY;BYDAY=SU;BYMONTH=4,5,6
+DESCRIPTION:Sebze: karisik sebze (enginar/kabak/yesillik).\nMeyve: cilek.\nSecenek: etli sebze + yogurt veya balik + salata.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-dinner-mo@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazartesi Akşam
+DTSTART;TZID=Europe/Istanbul:20260406T193000
+DTEND;TZID=Europe/Istanbul:20260406T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO;BYMONTH=4,5,6
+DESCRIPTION:Sebze: yesil salata.\nMeyve: cilek.\nSecenek: yogurt/kefir + kuruyemis veya lor + salata.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-dinner-tu@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Salı Akşam
+DTSTART;TZID=Europe/Istanbul:20260407T193000
+DTEND;TZID=Europe/Istanbul:20260407T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU;BYMONTH=4,5,6
+DESCRIPTION:Sebze: kabak/ispanak.\nMeyve: erik.\nSecenek: hindi/balik + sebze veya 3 yumurtali omlet + sebze.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-dinner-th@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Perşembe Akşam
+DTSTART;TZID=Europe/Istanbul:20260402T193000
+DTEND;TZID=Europe/Istanbul:20260402T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH;BYMONTH=4,5,6
+DESCRIPTION:Sebze: brokoli veya yesillik.\nMeyve: cilek.\nSecenek: balik (omega-3) veya yumurta + salata.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-dinner-fr@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cuma Akşam
+DTSTART;TZID=Europe/Istanbul:20260403T193000
+DTEND;TZID=Europe/Istanbul:20260403T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR;BYMONTH=4,5,6
+DESCRIPTION:Sebze: salata.\nMeyve: kiraz (varsa) yoksa cilek.\nSecenek: kefir/yogurt + kuruyemis veya lor + salata.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-dinner-sa@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cumartesi Akşam
+DTSTART;TZID=Europe/Istanbul:20260404T193000
+DTEND;TZID=Europe/Istanbul:20260404T200000
+RRULE:FREQ=WEEKLY;BYDAY=SA;BYMONTH=4,5,6
+DESCRIPTION:Sebze: salata.\nMeyve: elma.\nSecenek: hindi/et/balik + sebze.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-dinner-su@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazar Akşam
+DTSTART;TZID=Europe/Istanbul:20260405T193000
+DTEND;TZID=Europe/Istanbul:20260405T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU;BYMONTH=4,5,6
+DESCRIPTION:Sebze: karisik sebze.\nMeyve: cilek.\nSecenek: balik + salata veya hindi + sebze.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-matchfuel-we@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Çarşamba Maç yakıtı
+DTSTART;TZID=Europe/Istanbul:20260401T173000
+DTEND;TZID=Europe/Istanbul:20260401T175000
+RRULE:FREQ=WEEKLY;BYDAY=WE;BYMONTH=4,5,6
+DESCRIPTION:Sebze: domates + salatalik.\nMeyve: 1 muz.\nSecenek: patates+yogurt veya pirinc+hindi 150g veya 1 bardak pilav / 1.5 bardak makarna (pismis).
+END:VEVENT
+
+BEGIN:VEVENT
+UID:meals-spring-matchafter-we@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Çarşamba Maç sonrası
+DTSTART;TZID=Europe/Istanbul:20260401T214500
+DTEND;TZID=Europe/Istanbul:20260401T221500
+RRULE:FREQ=WEEKLY;BYDAY=WE;BYMONTH=4,5,6
+DESCRIPTION:Sebze: salata + maydanoz.\nMeyve: elma (istersen).\nSecenek: balik 250g veya et 200g + sebze. Cok yorulduysan: 0.5 bardak pilav veya 1 bardak makarna.
+END:VEVENT
+
+END:VCALENDAR
