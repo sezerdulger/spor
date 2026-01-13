@@ -1,0 +1,236 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChatGPT//Sezer MEALS//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Istanbul
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:TRT
+DTSTART:20160101T000000
+END:STANDARD
+END:VTIMEZONE
+
+BEGIN:VEVENT
+UID:sezer-meals-breakfast-mo@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazartesi 09:30 Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260119T093000
+DTEND;TZID=Europe/Istanbul:20260119T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+DESCRIPTION:Seçenekler\nA) 3 tam + 2 beyaz + salata\nB) 4 tam omlet + mantar + kapya\nC) 2 tam + 3 beyaz + 1 kase yogurt
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-breakfast-tu@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Salı 09:30 Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260120T093000
+DTEND;TZID=Europe/Istanbul:20260120T100000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+DESCRIPTION:Seçenekler\nA) Menemen (3 tam) + yesillik\nB) 3 tam haslama + avokado (varsa)\nC) 1 kase yogurt + 2 tam yumurta
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-breakfast-we@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Çarşamba 09:30 Kahvaltı (hafif)
+DTSTART;TZID=Europe/Istanbul:20260114T093000
+DTEND;TZID=Europe/Istanbul:20260114T100000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DESCRIPTION:Hafif seçenekler\nA) 3 tam + 1 beyaz + salata\nB) 2 tam + 2 beyaz + 1 kase yogurt
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-breakfast-th@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Perşembe 09:30 Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260115T093000
+DTEND;TZID=Europe/Istanbul:20260115T100000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+DESCRIPTION:Seçenekler\nA) 3 tam omlet + ispanak + mantar\nB) 3 tam haslama + zeytin + salata
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-breakfast-fr@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cuma 09:30 Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260116T093000
+DTEND;TZID=Europe/Istanbul:20260116T100000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+DESCRIPTION:Seçenekler\nA) 4 tam + 1 beyaz + salata\nB) 3 tam + 2 beyaz
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-breakfast-sa@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cumartesi 09:30 Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260117T093000
+DTEND;TZID=Europe/Istanbul:20260117T100000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+DESCRIPTION:Seçenekler\nA) 3 tam yumurta + domates\nB) 2 tam + 3 beyaz + yogurt
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-breakfast-su@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazar 09:30 Kahvaltı
+DTSTART;TZID=Europe/Istanbul:20260118T093000
+DTEND;TZID=Europe/Istanbul:20260118T100000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+DESCRIPTION:Seçenekler\nA) 3 tam + 2 beyaz menemen\nB) 4 tam omlet + sebze
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-lunch-mo@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazartesi 13:30 Öğle (post)
+DTSTART;TZID=Europe/Istanbul:20260119T133000
+DTEND;TZID=Europe/Istanbul:20260119T140000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+DESCRIPTION:Seçenekler\nA) Hindi 250g + sebze\nB) Kirmizi et 200-250g + salata\nC) Balik 250g + yesillik\nD) Ihtiyac varsa 1 bardak pilav (pismis) veya 1-1.5 bardak makarna (pismis)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-lunch-we@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Çarşamba 13:30 Öğle (post)
+DTSTART;TZID=Europe/Istanbul:20260114T133000
+DTEND;TZID=Europe/Istanbul:20260114T140000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DESCRIPTION:Seçenekler\nA) Hindi 200-250g + sebze\nB) Kirmizi et 200g + salata
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-lunch-fr@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cuma 13:30 Öğle (post)
+DTSTART;TZID=Europe/Istanbul:20260116T133000
+DTEND;TZID=Europe/Istanbul:20260116T140000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+DESCRIPTION:Seçenekler\nA) Kirmizi et 250g + sebze\nB) Hindi 250g + salata\nC) Ihtiyac varsa 1 bardak pilav (pismis) veya 1-1.5 bardak makarna (pismis)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-lunch-tu@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Salı 14:00 Öğle
+DTSTART;TZID=Europe/Istanbul:20260120T140000
+DTEND;TZID=Europe/Istanbul:20260120T143000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+DESCRIPTION:Seçenekler\nA) Mercimek + mor lahana salata\nB) Nohut/fasulye + yogurt\nC) Ton balik + buyuk salata
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-lunch-th@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Perşembe 14:00 Öğle
+DTSTART;TZID=Europe/Istanbul:20260115T140000
+DTEND;TZID=Europe/Istanbul:20260115T143000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+DESCRIPTION:Seçenekler\nA) Nohut/fasulye + salata\nB) Mercimek + yogurt
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-lunch-sa@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cumartesi 14:00 Öğle
+DTSTART;TZID=Europe/Istanbul:20260117T140000
+DTEND;TZID=Europe/Istanbul:20260117T143000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+DESCRIPTION:Seçenekler\nA) Ton balik + salata\nB) Bakliyat + yogurt
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-lunch-su@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazar 14:00 Öğle
+DTSTART;TZID=Europe/Istanbul:20260118T140000
+DTEND;TZID=Europe/Istanbul:20260118T143000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+DESCRIPTION:Seçenekler\nA) Etli sebze yemegi + yogurt\nB) Balik + salata
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-dinner-mo@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazartesi 19:30 Akşam
+DTSTART;TZID=Europe/Istanbul:20260119T193000
+DTEND;TZID=Europe/Istanbul:20260119T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+DESCRIPTION:Seçenekler\nA) Yogurt/kefir + kuruyemis\nB) Lor/cokelek 150-200g + salata
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-dinner-tu@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Salı 19:30 Akşam
+DTSTART;TZID=Europe/Istanbul:20260120T193000
+DTEND;TZID=Europe/Istanbul:20260120T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+DESCRIPTION:Seçenekler\nA) Hindi 200-250g + kabak/ispanak\nB) 3 yumurtali omlet + sebze\nC) Balik 200-250g + salata
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-dinner-th@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Perşembe 19:30 Akşam (omega-3)
+DTSTART;TZID=Europe/Istanbul:20260115T193000
+DTEND;TZID=Europe/Istanbul:20260115T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+DESCRIPTION:Seçenekler\nA) Uskumru/sardalya/somon 250g + brokoli\nB) Balik yoksa 3 tam yumurta + ceviz + salata
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-dinner-fr@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cuma 19:30 Akşam
+DTSTART;TZID=Europe/Istanbul:20260116T193000
+DTEND;TZID=Europe/Istanbul:20260116T200000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+DESCRIPTION:Seçenekler\nA) Kefir/yogurt + kuruyemis\nB) Lor 200g + salata
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-dinner-sa@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Cumartesi 19:30 Akşam
+DTSTART;TZID=Europe/Istanbul:20260117T193000
+DTEND;TZID=Europe/Istanbul:20260117T200000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+DESCRIPTION:Seçenekler\nA) Hindi/et 200-250g + sebze\nB) Balik 200-250g + salata
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-dinner-su@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Pazar 19:30 Akşam
+DTSTART;TZID=Europe/Istanbul:20260118T193000
+DTEND;TZID=Europe/Istanbul:20260118T200000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+DESCRIPTION:Seçenekler\nA) Balik 200-250g + mor lahana salata\nB) Hindi 200g + sebze
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-matchfuel-we@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Çarşamba 17:30 Maç yakıtı
+DTSTART;TZID=Europe/Istanbul:20260114T173000
+DTEND;TZID=Europe/Istanbul:20260114T175000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DESCRIPTION:Seçenekler\nA) Patates + yogurt\nB) Pirinc + hindi/tavuk 150g\nC) 1 bardak pilav (pismis) veya 1.5 bardak makarna (pismis)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sezer-meals-matchafter-we@chatgpt
+DTSTAMP:20260113T120000Z
+SUMMARY:Çarşamba 21:45 Maç sonrası
+DTSTART;TZID=Europe/Istanbul:20260114T214500
+DTEND;TZID=Europe/Istanbul:20260114T221500
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DESCRIPTION:Seçenekler\nA) Balik 250g + salata\nB) Et 200g + sebze\nC) Cok yorulduysan 0.5 bardak pilav veya 1 bardak makarna\nOpsiyonel Glutamine 1 olcek
+END:VEVENT
+
+END:VCALENDAR
